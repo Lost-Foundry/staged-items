@@ -1,0 +1,23 @@
+{
+  "id": "staged-items",
+  "title": "Staged Items",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "flags": {
+    "canUpload": true
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "description": "",
+  "esmodules": ["scripts/staged-weapon-sheet.js"]
+}

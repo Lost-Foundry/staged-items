@@ -19,6 +19,7 @@ export default class StagedItemSheet extends dnd5e.applications.item.ItemSheet5e
 Hooks.once("init", () => {
     console.log("Initializing Staged Item Sheet.");
     foundry.applications.apps.DocumentSheetConfig.registerSheet(Item, "staged-items", StagedItemSheet, {
+        types: ["weapon", "tool"],
         makeDefault: false,
         label: "Staged Item"
     })
